@@ -21,14 +21,14 @@ It gets close to the feel of the reference. It is not an exact copy, and it take
 **With Git**
 
 ```text
-git clone https://github.com/jmalkynj/montaj ~/.claude/skills/montaj
+git clone https://github.com/rhb7x/montaj ~/.claude/skills/montaj
 ```
 
 Then ask Claude Code to run `scripts/doctor.mjs` from that folder and tell you what is missing.
 
 **With the ZIP**
 
-1. Download it from [Releases](https://github.com/jmalkynj/montaj/releases/latest) and extract it.
+1. Download it from [Releases](https://github.com/rhb7x/montaj/releases/latest) and extract it.
 2. Open Claude Code and send:
 
 ```text

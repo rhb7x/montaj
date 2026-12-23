@@ -8,7 +8,7 @@
 
 ## التركيب
 
-1. حمّل الملف من [صفحة الإصدارات](https://github.com/jmalkynj/montaj/releases/latest) وفك ضغطه.
+1. حمّل الملف من [صفحة الإصدارات](https://github.com/rhb7x/montaj/releases/latest) وفك ضغطه.
 2. افتح Claude Code وأرسل:
 
 ```text
