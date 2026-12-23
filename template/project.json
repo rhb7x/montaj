@@ -1,0 +1,12 @@
+{
+  "name": "reel",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "duration": 12,
+  "voice": "",
+  "music": { "mode": "auto", "mood": "bright", "level": 0.3 },
+  "sfxLevel": 0.42,
+  "images": {},
+  "footage": []
+}

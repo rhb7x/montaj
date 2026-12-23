@@ -1,0 +1,46 @@
+MONTAJ FREE USE LICENSE 1.0
+
+Copyright (c) 2026 Jamal Almarhabi (جمال المرهبي). All rights reserved.
+Website: https://jamalalmarhabi.com
+
+"The Skill" means the Montaj skill: its instructions, scripts, drawing engine,
+template and documentation. Third-party parts named in COPYRIGHT.md are not
+covered by this license and keep their own.
+
+1. YOU MAY, FREE OF CHARGE
+   a. install and use the Skill on your own computers, for personal and
+      commercial work, including work for your clients;
+   b. change your own copy for your own use;
+   c. share the official page with anyone:
+      https://jamalalmarhabi.com/articles/reel-studio-claude-skill/
+
+2. YOUR VIDEOS ARE YOURS
+   Videos and images you make with the Skill belong to you. You may publish and
+   sell them. No credit is required. Files you put into them, such as footage,
+   music, fonts and logos, need their owners' permission.
+
+3. YOU MAY NOT, WITHOUT WRITTEN PERMISSION
+   a. sell, rent or sublicense the Skill, or include it in a paid product,
+      course, bundle or subscription;
+   b. upload or redistribute the Skill or a changed version of it. Share the
+      official page instead;
+   c. remove or change the author's name, copyright notices or this license;
+   d. present the Skill as your own work, or suggest that Jamal Almarhabi
+      endorses you.
+
+4. RESPECT OTHER CREATORS
+   The Skill is made for learning a style. You are responsible for what you
+   make. Do not use it to copy another creator's footage, music, logo,
+   characters or text.
+
+5. NO WARRANTY
+   The Skill is provided "as is", without warranty of any kind. To the extent
+   the law allows, the author is not liable for any damage that comes from
+   using it.
+
+6. ENDING
+   This license ends if you break it. Delete your copies of the Skill then.
+   Videos you already made remain yours.
+
+Permission requests: https://jamalalmarhabi.com/#contact
+If the English and Arabic texts differ, the Arabic text prevails.
